@@ -1,0 +1,9 @@
+typer
+rich
+requests
+ipwhois
+python-whois
+scapy
+python-nmap
+pybluez
+dnspython
